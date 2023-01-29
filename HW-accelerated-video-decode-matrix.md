@@ -1,12 +1,12 @@
 RPI:
-h264: hw decode & hw compose, low latency
-h265: hw decode & gpu compose (Pi 4 only), medium latency
-mjpeg: sw decode & gpu compose, medium latency
+* h264: hw decode & hw compose, low latency
+* h265: hw decode & gpu compose (Pi 4 only), medium latency
+* mjpeg: sw decode & gpu compose, medium latency
 
 X86:
-h264: sw decode & gpu compose, low latency (on devices with good cpu compute power)
-h264: sw decode & gpu compose, low latency (on devices with good cpu compute power)
-mjpeg: sw decode & gpu compose, low latency (on devices with good cpu compute power)
+* h264: sw decode & gpu compose, low latency (on devices with good cpu compute power)
+* h264: sw decode & gpu compose, low latency (on devices with good cpu compute power)
+* mjpeg: sw decode & gpu compose, low latency (on devices with good cpu compute power)
 
 Other platforms: sw decode & gpu compose should always be available as fallback.
 
