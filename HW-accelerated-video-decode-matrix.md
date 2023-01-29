@@ -1,5 +1,5 @@
 RPI:
-* h264: hw decode & hw compose, low latency
+* h264: hw decode & hw compose, low latency. needs "fkms" enabled on rpi 4
 * h265: hw decode & gpu compose (Pi 4 only), medium latency
 * mjpeg: sw decode & gpu compose, medium latency
 
